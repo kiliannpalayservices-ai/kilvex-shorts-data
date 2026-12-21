@@ -2,7 +2,7 @@ name: Scan clips Twitch
 
 on:
   schedule:
-    # 07:00 UTC = 08h Paris (hiver) / 09h (ete). Cron GitHub = UTC only.
+    # Toutes les 2h (repo public = Actions gratuites). Cron GitHub = UTC.
     - cron: "0 */2 * * *"
   workflow_dispatch: {}
 
