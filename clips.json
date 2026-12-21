@@ -1,11 +1,1383 @@
 {
- "generated": "2026-12-21T00:00:00Z",
- "note": "Placeholder — remplace automatiquement par le scan GitHub Actions des que les secrets Twitch sont configures.",
+ "generated": "2026-12-21T12:27:10Z",
+ "login": "kilvextv",
+ "count": 172,
  "clips": [
-  {"s":"UninterestedModernCardTakeNRG-tSlnX4lgFv_sObj8","t":"CLIP | 🔫 CS2 FR | Ace Cache (by kilvextv)","d":"2026-07-16","dur":54,"v":26,"url":"https://www.twitch.tv/kilvextv/clip/UninterestedModernCardTakeNRG-tSlnX4lgFv_sObj8"},
-  {"s":"TangentialSparklyConsoleDeIlluminati-Awt67k-pEaihuc8s","t":"CLIP | 🔫 CS2 FR | 4 kills Nuke (by kilvextv)","d":"2026-07-17","dur":59,"v":3,"url":"https://www.twitch.tv/kilvextv/clip/TangentialSparklyConsoleDeIlluminati-Awt67k-pEaihuc8s"},
-  {"s":"PolishedArtsyWeaselCharlietheUnicorn-8y4x60W2k5Lqqhbv","t":"CLIP | 🔫 CS2 FR | Kill nade (by kilvextv)","d":"2026-07-17","dur":60,"v":8,"url":"https://www.twitch.tv/kilvextv/clip/PolishedArtsyWeaselCharlietheUnicorn-8y4x60W2k5Lqqhbv"},
-  {"s":"AmusedCourageousGarbageSaltBae-PPde-Iv94wuvH7CX","t":"WzBot CLIP | 🔫 CS2 FR | On va frag du CS low elo RUSH B! (WizeBot auto)","d":"2026-10-05","dur":60,"v":4,"url":"https://www.twitch.tv/kilvextv/clip/AmusedCourageousGarbageSaltBae-PPde-Iv94wuvH7CX"},
-  {"s":"ThirstyAdventurousGoldfishPartyTime-0XycmHmLJRaPIKTa","t":"🔫 CS2 FR | Situation hilarante sur cache (by kilvextv)","d":"2026-12-09","dur":41,"v":4,"url":"https://www.twitch.tv/kilvextv/clip/ThirstyAdventurousGoldfishPartyTime-0XycmHmLJRaPIKTa"}
+  {
+   "s": "BrightSlipperyMonitorWoofer-ngcSdajyL-I0xGYZ",
+   "t": "🔫 CS2 FR | Le talent à l'état pur (et oui, il a finit par faire son ace) (by anthoSTRONG)",
+   "d": "2026-12-21",
+   "dur": 23,
+   "v": 9,
+   "url": "https://www.twitch.tv/kilvextv/clip/BrightSlipperyMonitorWoofer-ngcSdajyL-I0xGYZ"
+  },
+  {
+   "s": "PlausibleExpensiveRadishKippa-TEOaEuwPO9Fff921",
+   "t": "🔫 CS2 FR | 3 sandbag banane vraiment ? J'ai pas la méta mais why not as we say (by kilvextv)",
+   "d": "2026-12-21",
+   "dur": 28,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/PlausibleExpensiveRadishKippa-TEOaEuwPO9Fff921"
+  },
+  {
+   "s": "HedonisticTangentialFiddleheadsTinyFace-iT2eyvgJ-DuSuDaq",
+   "t": "🔫 CS2 FR | J'ai une équipe en OR ! (by kilvextv)",
+   "d": "2026-12-21",
+   "dur": 33,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/HedonisticTangentialFiddleheadsTinyFace-iT2eyvgJ-DuSuDaq"
+  },
+  {
+   "s": "PeppyTalentedDogResidentSleeper-T49e72NvjXkGEUcB",
+   "t": "🔫 CS2 FR | On m'explique ce qu'il a voulu faire ? XD (by kilvextv)",
+   "d": "2026-12-20",
+   "dur": 43,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/PeppyTalentedDogResidentSleeper-T49e72NvjXkGEUcB"
+  },
+  {
+   "s": "HappyBlueQueleaPoooound-C0NhDdvQp-sSu-A3",
+   "t": "WzBot CLIP | 🔫 CS2 FR | Mon poulet est... ce qu'il est :/ ! !lurk !socials !fun !disc (by kilvextv)",
+   "d": "2026-12-20",
+   "dur": 60,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/HappyBlueQueleaPoooound-C0NhDdvQp-sSu-A3"
+  },
+  {
+   "s": "ExpensiveIcyEggKippa-7DGNtHIrcIXOnghV",
+   "t": "🔫 CS2 FR | Ils font tjrs plaisir ces travers smoke (by kilvextv)",
+   "d": "2026-12-20",
+   "dur": 36,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ExpensiveIcyEggKippa-7DGNtHIrcIXOnghV"
+  },
+  {
+   "s": "IronicNaiveCaribouSeemsGood-Myk9HjxyBYZAlVhL",
+   "t": "🔫 CS2 FR | Le timing parfait (by kilvextv)",
+   "d": "2026-12-19",
+   "dur": 55,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/IronicNaiveCaribouSeemsGood-Myk9HjxyBYZAlVhL"
+  },
+  {
+   "s": "EntertainingBlazingGalagoTebowing-VCdgbj7O70a1DjxJ",
+   "t": "🔫 CS2 FR | Le MAG-7 c'est tellement une dingz ! (by kilvextv)",
+   "d": "2026-12-19",
+   "dur": 35,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/EntertainingBlazingGalagoTebowing-VCdgbj7O70a1DjxJ"
+  },
+  {
+   "s": "ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl",
+   "t": "🔫 CS2 FR | Celui là si c'est pas de la luck :p (by kilvextv)",
+   "d": "2026-12-19",
+   "dur": 28,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl"
+  },
+  {
+   "s": "DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP",
+   "t": "🔫 CS2 FR | Tout est dans l'arme en effet, l'AWP comme d'hab (by kilvextv)",
+   "d": "2026-12-19",
+   "dur": 36,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP"
+  },
+  {
+   "s": "ExuberantZealousWolverineBIRB-gZMqT3uc6g4BpiXs",
+   "t": "parkour",
+   "d": "2026-12-19",
+   "dur": 22,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ExuberantZealousWolverineBIRB-gZMqT3uc6g4BpiXs"
+  },
+  {
+   "s": "TolerantSolidGarageCoolCat-Xr0z2q0MQzY6GZG6",
+   "t": "🔫 CS2 FR | Du cheat sur CS ? Noooonnn... La preuve en image... (by kilvextv)",
+   "d": "2026-12-16",
+   "dur": 19,
+   "v": 16,
+   "url": "https://www.twitch.tv/kilvextv/clip/TolerantSolidGarageCoolCat-Xr0z2q0MQzY6GZG6"
+  },
+  {
+   "s": "FrailStylishBibimbapTakeNRG-yiHh7LP-PPvwjQRu",
+   "t": "🔫 CS2 FR | Faut que je prouve à Malhiak que je gère le zeus sur Verttigo! (by malhiak)",
+   "d": "2026-12-16",
+   "dur": 50,
+   "v": 7,
+   "url": "https://www.twitch.tv/kilvextv/clip/FrailStylishBibimbapTakeNRG-yiHh7LP-PPvwjQRu"
+  },
+  {
+   "s": "TransparentPhilanthropicWoodpeckerFutureMan-DUlRJ4kk9LUdlJYN",
+   "t": "WzBot CLIP | 🔫 CS2 FR | Mon poulet est... ce qu'il est :/ ! !lurk !socials !fun !disc (by kilvextv)",
+   "d": "2026-12-16",
+   "dur": 60,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/TransparentPhilanthropicWoodpeckerFutureMan-DUlRJ4kk9LUdlJYN"
+  },
+  {
+   "s": "CorrectFrozenOpossumCclamChamp-6GXvN5VyqQmx3LNJ",
+   "t": "🔫 CS2 FR | Le nooblard par excellence ! XD (by malhiak)",
+   "d": "2026-12-16",
+   "dur": 47,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/CorrectFrozenOpossumCclamChamp-6GXvN5VyqQmx3LNJ"
+  },
+  {
+   "s": "CharmingBoringPeanutBatChest-hI98mykjoq3FoalO",
+   "t": "🔫 CS2 FR | La renta de cette éco, Mama ! Et du rp CS en bonus c'est pour moi c'est kdo(by kilvextv)",
+   "d": "2026-12-15",
+   "dur": 44,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/CharmingBoringPeanutBatChest-hI98mykjoq3FoalO"
+  },
+  {
+   "s": "EsteemedFunnyMuleJebaited-BsXHf6ny4hPXTjCR",
+   "t": "🔫 CS2 FR | La qualité de ce gameplay mazette! (by kilvextv)",
+   "d": "2026-12-15",
+   "dur": 44,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/EsteemedFunnyMuleJebaited-BsXHf6ny4hPXTjCR"
+  },
+  {
+   "s": "BoredSpeedyGoshawkOptimizePrime-bdjbPoofhQgf4ACC",
+   "t": "🔫 CS2 FR | On me fait des cadeaux, et je les honore ! (by kilvextv)",
+   "d": "2026-12-14",
+   "dur": 31,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/BoredSpeedyGoshawkOptimizePrime-bdjbPoofhQgf4ACC"
+  },
+  {
+   "s": "FancyHorribleBoarWoofer-NI9DdtVJ2SYiu6i9",
+   "t": "🔫 CS2 FR | P'tit triplet (by zoostaa)",
+   "d": "2026-12-13",
+   "dur": 24,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/FancyHorribleBoarWoofer-NI9DdtVJ2SYiu6i9"
+  },
+  {
+   "s": "AmazonianCharmingNeanderthalDBstyle-BiZGZ23pwtQHnt9D",
+   "t": "🔫 CS2 FR | Une p'tite poké (by kilvextv)",
+   "d": "2026-12-13",
+   "dur": 29,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/AmazonianCharmingNeanderthalDBstyle-BiZGZ23pwtQHnt9D"
+  },
+  {
+   "s": "InspiringHomelySowOSfrog-O9HEcCC5GnuZBCsC",
+   "t": "🔫 CS2 FR | Oupsi, vive la scout (by kilvextv)",
+   "d": "2026-12-13",
+   "dur": 25,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/InspiringHomelySowOSfrog-O9HEcCC5GnuZBCsC"
+  },
+  {
+   "s": "ThirstyAdventurousGoldfishPartyTime-0XycmHmLJRaPIKTa",
+   "t": "🔫 CS2 FR | Situation hilarante sur cache (by kilvextv)",
+   "d": "2026-12-09",
+   "dur": 42,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/ThirstyAdventurousGoldfishPartyTime-0XycmHmLJRaPIKTa"
+  },
+  {
+   "s": "HomelyFantasticCheddarThisIsSparta-wWdT5iaC0qIedhUy",
+   "t": "🔫 CS2 FR | Alors ça c'est de la cartouche (by stokonflex)",
+   "d": "2026-12-06",
+   "dur": 14,
+   "v": 14,
+   "url": "https://www.twitch.tv/kilvextv/clip/HomelyFantasticCheddarThisIsSparta-wWdT5iaC0qIedhUy"
+  },
+  {
+   "s": "StrongScaryStinkbugSuperVinlin-1w6JH9lqJRIb9uPR",
+   "t": "🔫 CS2 FR | P'tit ace à l'AWP ça vous dit ? (by kilvextv)",
+   "d": "2026-12-06",
+   "dur": 60,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/StrongScaryStinkbugSuperVinlin-1w6JH9lqJRIb9uPR"
+  },
+  {
+   "s": "EnergeticAffluentGoatKappaPride-c6JTWrW3PHAdjyv6",
+   "t": "🔫 CS2 FR | Du génie en fait (by M'anphou)",
+   "d": "2026-12-06",
+   "dur": 29,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/EnergeticAffluentGoatKappaPride-c6JTWrW3PHAdjyv6"
+  },
+  {
+   "s": "UnusualStupidMomHumbleLife-DggbsJbj-bRZBM_W",
+   "t": "🔫 CS2 FR | Quelqu'un m'explique ce one tap ? (by M'anphou)",
+   "d": "2026-12-06",
+   "dur": 51,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/UnusualStupidMomHumbleLife-DggbsJbj-bRZBM_W"
+  },
+  {
+   "s": "HorribleSparklyMooseOSkomodo-YKBoVcLwlB1i6zX8",
+   "t": "🔫 CS2 FR | Ce genre de one tap que je veux mettre plus souvent (by kilvextv)",
+   "d": "2026-12-05",
+   "dur": 15,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/HorribleSparklyMooseOSkomodo-YKBoVcLwlB1i6zX8"
+  },
+  {
+   "s": "ModernGiftedNeanderthalSoBayed-ET3ZwkcinNTcRx5D",
+   "t": "🔫 CS2 FR | Le ptit clutch de Shéri (by SHERI)",
+   "d": "2026-12-04",
+   "dur": 37,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/ModernGiftedNeanderthalSoBayed-ET3ZwkcinNTcRx5D"
+  },
+  {
+   "s": "ResourcefulStormyButterHeyGirl-KGHIYo8WzuLO5vxH",
+   "t": "🔫 CS2 FR | Clutch avec style une fois de plus (by ezraeloff)",
+   "d": "2026-12-04",
+   "dur": 25,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/ResourcefulStormyButterHeyGirl-KGHIYo8WzuLO5vxH"
+  },
+  {
+   "s": "SmilingEnchantingWolfCclamChamp-jUxNOJHlCD2ehQBh",
+   "t": "🔫 CS2 FR | Et le clutch du goat (by ProfGamer)",
+   "d": "2026-12-04",
+   "dur": 42,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/SmilingEnchantingWolfCclamChamp-jUxNOJHlCD2ehQBh"
+  },
+  {
+   "s": "HomelyBlatantHamDatSheffy-e7CCwqaoqvpxeZ53",
+   "t": "🔫 CS2 FR | Les collats toujours là pour nous régaler (by kilvextv)",
+   "d": "2026-12-03",
+   "dur": 49,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/HomelyBlatantHamDatSheffy-e7CCwqaoqvpxeZ53"
+  },
+  {
+   "s": "SullenBumblingCamelPRChase-lyrEh7nBqiIfoi83",
+   "t": "🔫 CS2 FR | Kill through smoke with style and blurry cam! ^^ (by kilvextv)",
+   "d": "2026-12-02",
+   "dur": 28,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/SullenBumblingCamelPRChase-lyrEh7nBqiIfoi83"
+  },
+  {
+   "s": "SpoopyMagnificentAntKappaPride-Xnb8TNxQAfsbKBUH",
+   "t": "🔫 CS2 FR | Peppapeek en mode détente qui clutch comme d'hab  (by kilvextv)",
+   "d": "2026-11-26",
+   "dur": 42,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/SpoopyMagnificentAntKappaPride-Xnb8TNxQAfsbKBUH"
+  },
+  {
+   "s": "SparklingTenuousPenguinSeemsGood-zpXxAMwKv6SVcliP",
+   "t": "🔫 CS2 FR | Ce genre d'action ça fait plaiz quand ça passe (by kilvextv)",
+   "d": "2026-11-25",
+   "dur": 41,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/SparklingTenuousPenguinSeemsGood-zpXxAMwKv6SVcliP"
+  },
+  {
+   "s": "GoldenHungryMonitorFloof-v72r0n9nBzhL_Z7C",
+   "t": "🔫 CS2 FR | Définition d'un rat en secret sur Nuke  (by kilvextv)",
+   "d": "2026-11-24",
+   "dur": 41,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/GoldenHungryMonitorFloof-v72r0n9nBzhL_Z7C"
+  },
+  {
+   "s": "HelpfulRockySoybeanTheRinger-HZUP4H0Sok_2UHE3",
+   "t": "🔫 CS2 FR | La LUCK (by kilvextv)",
+   "d": "2026-11-23",
+   "dur": 18,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/HelpfulRockySoybeanTheRinger-HZUP4H0Sok_2UHE3"
+  },
+  {
+   "s": "HeartlessFaintHamburgerWOOP-3evEQwBRxfRNhqb0",
+   "t": "🔫 CS2 FR | Sacré clutch du random (by kilvextv)",
+   "d": "2026-11-16",
+   "dur": 30,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/HeartlessFaintHamburgerWOOP-3evEQwBRxfRNhqb0"
+  },
+  {
+   "s": "CrispyAuspiciousWaspNotATK-ZAGZ3M7N25ego95D",
+   "t": "🔫 CS2 FR | Pokeball power! (by kilvextv)",
+   "d": "2026-11-12",
+   "dur": 12,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/CrispyAuspiciousWaspNotATK-ZAGZ3M7N25ego95D"
+  },
+  {
+   "s": "TentativeAbstruseMoonFUNgineer-goIK4bkoPm3wBSPr",
+   "t": "🔫 CS2 FR | Massacre à la PP-Bizon (rien que pour M'anphou) (by kilvextv)",
+   "d": "2026-10-29",
+   "dur": 17,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/TentativeAbstruseMoonFUNgineer-goIK4bkoPm3wBSPr"
+  },
+  {
+   "s": "GoodColorfulOkapiFrankerZ-b74RD0ucTSXHOh8o",
+   "t": "🔫 CS2 FR | Les randoms tjrs là pour nous régaler (by kilvextv)",
+   "d": "2026-10-29",
+   "dur": 23,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/GoodColorfulOkapiFrankerZ-b74RD0ucTSXHOh8o"
+  },
+  {
+   "s": "CleanTriumphantSquirrelFloof-DMU06fSSSr2VvmAC",
+   "t": "🔫 CS2 FR | Massacre au Mag-7 ? (by kilvextv)",
+   "d": "2026-10-29",
+   "dur": 32,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/CleanTriumphantSquirrelFloof-DMU06fSSSr2VvmAC"
+  },
+  {
+   "s": "DeafEmpathicCrabKappa-7qcE4Z5HU7KYQS_v",
+   "t": "🔫 CS2 FR | Le deagle sur vertigo c'est mon arme (by kilvextv)",
+   "d": "2026-10-28",
+   "dur": 32,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/DeafEmpathicCrabKappa-7qcE4Z5HU7KYQS_v"
+  },
+  {
+   "s": "UglyCreativeCarabeefAliens-0K8Y1t6mUyz4TM3o",
+   "t": "🔫 CS2 FR | Il était cuit alors on va le chercher (by kilvextv)",
+   "d": "2026-10-28",
+   "dur": 27,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/UglyCreativeCarabeefAliens-0K8Y1t6mUyz4TM3o"
+  },
+  {
+   "s": "PowerfulTenderMangoDxAbomb-6KSCM0pEbUxBbpvN",
+   "t": "🔫 CS2 FR | Bouge de là ! Vertigo my home (by kilvextv)",
+   "d": "2026-10-28",
+   "dur": 14,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/PowerfulTenderMangoDxAbomb-6KSCM0pEbUxBbpvN"
+  },
+  {
+   "s": "PhilanthropicStupidGoblinMcaT-tU8XuDIgBnsBOCBj",
+   "t": "WzBot CLIP | 🔫 CS2 FR | Here we go again...👌🏻 !lurk !socials !fun !discord (by kilvextv)",
+   "d": "2026-10-22",
+   "dur": 60,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/PhilanthropicStupidGoblinMcaT-tU8XuDIgBnsBOCBj"
+  },
+  {
+   "s": "UnusualEsteemedAdminNinjaGrumpy-MMDM0txEpODppCgP",
+   "t": "« j’aime ce quil ce passe »",
+   "d": "2026-10-22",
+   "dur": 30,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/UnusualEsteemedAdminNinjaGrumpy-MMDM0txEpODppCgP"
+  },
+  {
+   "s": "HorribleSmallPassionfruitPhilosoraptor-L7gBZWekr2B9kACD",
+   "t": "quasi mort tous ca pour un ping",
+   "d": "2026-10-22",
+   "dur": 30,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/HorribleSmallPassionfruitPhilosoraptor-L7gBZWekr2B9kACD"
+  },
+  {
+   "s": "EvilSillyNeanderthalTTours-xIAGrVFltiwyH2ge",
+   "t": "🔫 CS2 FR | Merci pour le blast (by kilvextv)",
+   "d": "2026-10-22",
+   "dur": 12,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/EvilSillyNeanderthalTTours-xIAGrVFltiwyH2ge"
+  },
+  {
+   "s": "PricklyHilariousIguanaPermaSmug-X7HbqiMwQaLj389-",
+   "t": "🔫 CS2 FR | Enchaînement non voulu oupsi (by kilvextv)",
+   "d": "2026-10-21",
+   "dur": 18,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/PricklyHilariousIguanaPermaSmug-X7HbqiMwQaLj389-"
+  },
+  {
+   "s": "KawaiiEasyClipsdadTheRinger-AE3PqCgH17dv55aP",
+   "t": "🔫 CS2 FR | Viewmodel des enfers merci ezra <3 ! (by ezraeloff)",
+   "d": "2026-10-21",
+   "dur": 38,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/KawaiiEasyClipsdadTheRinger-AE3PqCgH17dv55aP"
+  },
+  {
+   "s": "ElatedPolishedWalletFeelsBadMan-jn-wLsNF_xC_9Sii",
+   "t": "🔫 CS2 FR | Petit ace pour le goat (by Sett)",
+   "d": "2026-10-21",
+   "dur": 55,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ElatedPolishedWalletFeelsBadMan-jn-wLsNF_xC_9Sii"
+  },
+  {
+   "s": "TangentialCoyCardJonCarnage-CJWQz_2bhjMd71iT",
+   "t": "WzBot CLIP | 🔫 CS2 FR | Let's go to have fun on CS2👌🏻 !lurk !socials !fun !disc (by kilvextv)",
+   "d": "2026-10-20",
+   "dur": 60,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/TangentialCoyCardJonCarnage-CJWQz_2bhjMd71iT"
+  },
+  {
+   "s": "HandsomeTubularCucumber4Head-JMFigFgBHmUK1hNd",
+   "t": "🔫 CS2 FR | Quand jvous dis que je suis proprio de la cave ! (by kilvextv)",
+   "d": "2026-10-20",
+   "dur": 44,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/HandsomeTubularCucumber4Head-JMFigFgBHmUK1hNd"
+  },
+  {
+   "s": "SpookyNicePorcupineHassanChop-YBGZv47S7Rgc7G46",
+   "t": "🔫 CS2 FR | Aucun effort pour dodge la flash, mais je l'ai eu (by kilvextv)",
+   "d": "2026-10-15",
+   "dur": 16,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/SpookyNicePorcupineHassanChop-YBGZv47S7Rgc7G46"
+  },
+  {
+   "s": "OutstandingComfortableShingleRickroll-qalcFql0G2G0yXlH",
+   "t": "🔫 CS2 FR | Tir approximatif (by kilvextv)",
+   "d": "2026-10-14",
+   "dur": 17,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/OutstandingComfortableShingleRickroll-qalcFql0G2G0yXlH"
+  },
+  {
+   "s": "CredulousColdVultureTinyFace-mVzcmqcwSYNZd4y-",
+   "t": "🔫 CS2 FR | Ce genre de one tap !!! (by kilvextv)",
+   "d": "2026-10-14",
+   "dur": 15,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/CredulousColdVultureTinyFace-mVzcmqcwSYNZd4y-"
+  },
+  {
+   "s": "ConcernedGiftedMeerkatNerfBlueBlaster-YqaWpN4BtWQbEVGN",
+   "t": "🔫 CS2 FR | On va devoir tout faire (by kilvextv)",
+   "d": "2026-10-14",
+   "dur": 26,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ConcernedGiftedMeerkatNerfBlueBlaster-YqaWpN4BtWQbEVGN"
+  },
+  {
+   "s": "SplendidPowerfulMeerkatStrawBeary-xV6dThS2CJQzZ8Oc",
+   "t": "🔫 CS2 FR | only HS (by kilvextv)",
+   "d": "2026-10-14",
+   "dur": 27,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/SplendidPowerfulMeerkatStrawBeary-xV6dThS2CJQzZ8Oc"
+  },
+  {
+   "s": "InspiringLivelyFloofHeyGirl-_PUMapicpsoib0fy",
+   "t": "🔫 CS2 FR | Un ace AWP ? bien sûr on y va (by kilvextv)",
+   "d": "2026-10-14",
+   "dur": 60,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/InspiringLivelyFloofHeyGirl-_PUMapicpsoib0fy"
+  },
+  {
+   "s": "YummyLuckyCardPeteZaroll-bNBq9NJSNmDwjhYG",
+   "t": "🔫 CS2 FR | Secret is my place (by zoostaa)",
+   "d": "2026-10-13",
+   "dur": 18,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/YummyLuckyCardPeteZaroll-bNBq9NJSNmDwjhYG"
+  },
+  {
+   "s": "SleepyHonestFloofYee-aExNT1SpCnZgYu5i",
+   "t": "🔫 CS2 FR | J'devrais ptet utiliser le nova plus souvent ^^ (by kilvextv)",
+   "d": "2026-10-12",
+   "dur": 18,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/SleepyHonestFloofYee-aExNT1SpCnZgYu5i"
+  },
+  {
+   "s": "RockyRelievedInternRaccAttack-boGs6l4-QyvrsRfI",
+   "t": "🔫 CS2 FR | Tout ça a faillit mal se passer ^^ (by kilvextv)",
+   "d": "2026-10-11",
+   "dur": 24,
+   "v": 9,
+   "url": "https://www.twitch.tv/kilvextv/clip/RockyRelievedInternRaccAttack-boGs6l4-QyvrsRfI"
+  },
+  {
+   "s": "GoldenArtisticFerretStoneLightning-mH1AnsvRJD5a-Tj-",
+   "t": "🔫 CS2 FR | Jusqu'à la dernière balle (by kilvextv)",
+   "d": "2026-10-11",
+   "dur": 22,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/GoldenArtisticFerretStoneLightning-mH1AnsvRJD5a-Tj-"
+  },
+  {
+   "s": "VastPoisedPterodactylM4xHeh-rbCK3K6XrZGchKxq",
+   "t": "🔫 CS2 FR | Le ptit jump noscope qui fait plaiz ! (by mrthinox)",
+   "d": "2026-10-11",
+   "dur": 18,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/VastPoisedPterodactylM4xHeh-rbCK3K6XrZGchKxq"
+  },
+  {
+   "s": "FreezingTawdrySwallowBuddhaBar-wwxFawj6I26H0pbE",
+   "t": "🔫 CS2 FR | La petite tête qui dépasse (by kilvextv)",
+   "d": "2026-10-11",
+   "dur": 14,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/FreezingTawdrySwallowBuddhaBar-wwxFawj6I26H0pbE"
+  },
+  {
+   "s": "UninterestedMiniatureButterLeeroyJenkins-_oNGiUEC7_VXe8t9",
+   "t": "🔫 CS2 FR | Match annulé pour cheat :0 GPALEMO (by kilvextv)",
+   "d": "2026-10-11",
+   "dur": 10,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/UninterestedMiniatureButterLeeroyJenkins-_oNGiUEC7_VXe8t9"
+  },
+  {
+   "s": "WildSleepyCrocodilePoooound-QqSPHRxobPtu-b69",
+   "t": "🔫 CS2 FR | Je ne pensais pas avoir réussi ^^ (by kilvextv)",
+   "d": "2026-10-11",
+   "dur": 16,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/WildSleepyCrocodilePoooound-QqSPHRxobPtu-b69"
+  },
+  {
+   "s": "AverageSpikyBibimbapNerfBlueBlaster-LILtwf8ZghX5MADG",
+   "t": "🔫 CS2 FR | Ma sainte awp (by kilvextv)",
+   "d": "2026-10-10",
+   "dur": 22,
+   "v": 8,
+   "url": "https://www.twitch.tv/kilvextv/clip/AverageSpikyBibimbapNerfBlueBlaster-LILtwf8ZghX5MADG"
+  },
+  {
+   "s": "BitterAliveElephantBuddhaBar-bWo0YrjEsTxosgE6",
+   "t": "🔫 CS2 FR | On s'entraine aux décales (by kilvextv)",
+   "d": "2026-10-10",
+   "dur": 18,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/BitterAliveElephantBuddhaBar-bWo0YrjEsTxosgE6"
+  },
+  {
+   "s": "GiftedHappyOcelotTF2John-adD3RTKsukd8L-QM",
+   "t": "🔫 CS2 FR | Pendant que certains tryhard, d'autres s'amusent (by souli)",
+   "d": "2026-10-10",
+   "dur": 23,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/GiftedHappyOcelotTF2John-adD3RTKsukd8L-QM"
+  },
+  {
+   "s": "ScrumptiousSteamyPterodactylWholeWheat-hxdSzpWIVYM01BCy",
+   "t": "🔫 CS2 FR | On aime les ptits travers de cache (by kilvextv)",
+   "d": "2026-10-10",
+   "dur": 14,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/ScrumptiousSteamyPterodactylWholeWheat-hxdSzpWIVYM01BCy"
+  },
+  {
+   "s": "DifferentAlertWrenchNinjaGrumpy-BRAVndjNlc3fwI1x",
+   "t": "🔫 CS2 FR | Ne jamais sous-estimé le pistolet à clou ! (by kilvextv)",
+   "d": "2026-10-10",
+   "dur": 18,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/DifferentAlertWrenchNinjaGrumpy-BRAVndjNlc3fwI1x"
+  },
+  {
+   "s": "PuzzledCrunchyWatermelonBigBrother-K-GpTkO6tbyTw02a",
+   "t": "🔫 CS2 FR | On harcèle pas les pros du deagle (by karma)",
+   "d": "2026-10-07",
+   "dur": 14,
+   "v": 18,
+   "url": "https://www.twitch.tv/kilvextv/clip/PuzzledCrunchyWatermelonBigBrother-K-GpTkO6tbyTw02a"
+  },
+  {
+   "s": "WiseAttractiveThymeDancingBaby-m3FiOvNb6MmdB867",
+   "t": "🔫 CS2 FR | Petit wallbang qui fait plaisir (by kilvextv)",
+   "d": "2026-10-07",
+   "dur": 20,
+   "v": 8,
+   "url": "https://www.twitch.tv/kilvextv/clip/WiseAttractiveThymeDancingBaby-m3FiOvNb6MmdB867"
+  },
+  {
+   "s": "DarkAverageSushiPanicBasket-kc3xwdyVQ3J2eeeW",
+   "t": "🔫 CS2 FR | Petit clutch facile (by Kilvex)",
+   "d": "2026-10-07",
+   "dur": 42,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/DarkAverageSushiPanicBasket-kc3xwdyVQ3J2eeeW"
+  },
+  {
+   "s": "GeniusAffluentTermiteRuleFive-HCnNghC0NGcvL5py",
+   "t": "🔫 CS2 FR | Au pixel près (by kilvextv)",
+   "d": "2026-10-07",
+   "dur": 52,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/GeniusAffluentTermiteRuleFive-HCnNghC0NGcvL5py"
+  },
+  {
+   "s": "FilthyUninterestedFriesKappaRoss-vP1z1GDeW4d7UqE9",
+   "t": "🔫 CS2 FR | Clutch alors que je n'y croyais pas moi-même (by kilvextv)",
+   "d": "2026-10-07",
+   "dur": 60,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/FilthyUninterestedFriesKappaRoss-vP1z1GDeW4d7UqE9"
+  },
+  {
+   "s": "LittleCrackyZebraNotLikeThis-UBBLUkcCNgu6p_zE",
+   "t": "🔫 CS2 FR | On aime cache pour ses travers (by kilvextv)",
+   "d": "2026-10-06",
+   "dur": 23,
+   "v": 13,
+   "url": "https://www.twitch.tv/kilvextv/clip/LittleCrackyZebraNotLikeThis-UBBLUkcCNgu6p_zE"
+  },
+  {
+   "s": "AmusedCourageousGarbageSaltBae-PPde-Iv94wuvH7CX",
+   "t": "WzBot CLIP | 🔫 CS2 FR | On va frag du CS low elo ^^👌🏻RUSH B! !lurk !socials !fu (by kilvextv)",
+   "d": "2026-10-05",
+   "dur": 60,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/AmusedCourageousGarbageSaltBae-PPde-Iv94wuvH7CX"
+  },
+  {
+   "s": "AliveFunCurlewVoteNay-FwYd6_ZIxB6CWZS5",
+   "t": "🔫 CS2 FR | Un petit ace fort sympathique (by kilvextv)",
+   "d": "2026-10-05",
+   "dur": 58,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/AliveFunCurlewVoteNay-FwYd6_ZIxB6CWZS5"
+  },
+  {
+   "s": "ImpartialTenderKangarooAMPEnergyCherry-EOdZ_WlT4HIbm1Se",
+   "t": "🔫 CS2 FR | Et ça enchaîne les kills (by kilvextv)",
+   "d": "2026-10-04",
+   "dur": 20,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ImpartialTenderKangarooAMPEnergyCherry-EOdZ_WlT4HIbm1Se"
+  },
+  {
+   "s": "CarefulAmazonianSheepImGlitch-EXsBji6anTkfWDpp",
+   "t": "🔫 CS2 FR | Il n'aurait jamais du redécaler (made by zoostaa)",
+   "d": "2026-10-03",
+   "dur": 60,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/CarefulAmazonianSheepImGlitch-EXsBji6anTkfWDpp"
+  },
+  {
+   "s": "CoyCharmingLasagnaCmonBruh-VpMl_G03ADLxlwzh",
+   "t": "🔫 CS2 FR | On est au top ! (by kilvextv)",
+   "d": "2026-10-03",
+   "dur": 19,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/CoyCharmingLasagnaCmonBruh-VpMl_G03ADLxlwzh"
+  },
+  {
+   "s": "DifferentCleverAmazonSwiftRage-R5ud9_1MHsuQmt6z",
+   "t": "🔫 CS2 FR | Cache, la map des TRAVERS (by kilvextv)",
+   "d": "2026-10-03",
+   "dur": 14,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/DifferentCleverAmazonSwiftRage-R5ud9_1MHsuQmt6z"
+  },
+  {
+   "s": "AmusedTentativeEchidnaCoolStoryBob-jiJLXA9xXZCc4PaS",
+   "t": "🔫 CS2 FR | J'adore cette technique (by kilvextv)",
+   "d": "2026-10-03",
+   "dur": 17,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/AmusedTentativeEchidnaCoolStoryBob-jiJLXA9xXZCc4PaS"
+  },
+  {
+   "s": "VenomousGeniusPeppermintDxCat-F71Ej_eonyxyD-W0",
+   "t": "🔫 CS2 FR | P'tit one tap CT qui fait plaiz (by kilvextv)",
+   "d": "2026-09-30",
+   "dur": 32,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/VenomousGeniusPeppermintDxCat-F71Ej_eonyxyD-W0"
+  },
+  {
+   "s": "HorribleClumsyNoodleANELE-EJvLEekWxmzTaBuP",
+   "t": "🔫 CS2 FR | Ce genre de noscope qui passe tu sais pas comment (by kilvextv)",
+   "d": "2026-09-30",
+   "dur": 30,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/HorribleClumsyNoodleANELE-EJvLEekWxmzTaBuP"
+  },
+  {
+   "s": "ApatheticCrazyDragonfruitSoBayed-z55k3cPAK3XAXrQC",
+   "t": "🔫 CS2 FR | Voilà une décale pixel (by kilvextv)",
+   "d": "2026-09-29",
+   "dur": 10,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/ApatheticCrazyDragonfruitSoBayed-z55k3cPAK3XAXrQC"
+  },
+  {
+   "s": "ConcernedDelightfulHerringLitty-2s1kJOJY2gdeMdXC",
+   "t": "🔫 CS2 FR | Ma team va-t-elle donc m'aider ? ^^ (by kilvextv)",
+   "d": "2026-09-29",
+   "dur": 24,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ConcernedDelightfulHerringLitty-2s1kJOJY2gdeMdXC"
+  },
+  {
+   "s": "FrozenWrongRadicchioDancingBaby-miKY08MJj09a7ZlO",
+   "t": "🔫 CS2 FR | Décidément ! Ne venez pas banane (by kilvextv)",
+   "d": "2026-09-29",
+   "dur": 22,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/FrozenWrongRadicchioDancingBaby-miKY08MJj09a7ZlO"
+  },
+  {
+   "s": "ChillyFastTrayFailFish-yk40YiuzTSxJtik1",
+   "t": "🔫 CS2 FR | You play hide & seek? (by kilvextv)",
+   "d": "2026-09-27",
+   "dur": 19,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ChillyFastTrayFailFish-yk40YiuzTSxJtik1"
+  },
+  {
+   "s": "FastFaithfulYakinikuTooSpicy-pPzZraSJl3nK3fp_",
+   "t": "🔫 CS2 FR | Ce genre de noscope srx (by kilvextv)",
+   "d": "2026-09-27",
+   "dur": 11,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/FastFaithfulYakinikuTooSpicy-pPzZraSJl3nK3fp_"
+  },
+  {
+   "s": "ComfortableAttractiveSnoodTF2John-CuMYi7pPDdrb4-6B",
+   "t": "🔫 CS2 FR | A peine vu ! (by kilvextv)",
+   "d": "2026-09-27",
+   "dur": 16,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ComfortableAttractiveSnoodTF2John-CuMYi7pPDdrb4-6B"
+  },
+  {
+   "s": "AntediluvianBlueGrouseHoneyBadger-UScr69OVp4bUnTTl",
+   "t": "🔫 CS2 FR | So lucky ^^  (by kilvextv)",
+   "d": "2026-09-26",
+   "dur": 30,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/AntediluvianBlueGrouseHoneyBadger-UScr69OVp4bUnTTl"
+  },
+  {
+   "s": "HappyCrackyMacaroniFeelsBadMan-I68x1Q27szSisSH7",
+   "t": "🔫 CS2 FR | Ces fameux timing comme d'hab --' (by kilvextv)",
+   "d": "2026-09-26",
+   "dur": 56,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/HappyCrackyMacaroniFeelsBadMan-I68x1Q27szSisSH7"
+  },
+  {
+   "s": "UnusualFragileClipsmomBlargNaut-BjajBNph5mcejb6I",
+   "t": "🔫 CS2 FR | Sorry pour celui qui s'est pris cette pépite :/ (by kilvextv)",
+   "d": "2026-09-26",
+   "dur": 20,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/UnusualFragileClipsmomBlargNaut-BjajBNph5mcejb6I"
+  },
+  {
+   "s": "SuspiciousEsteemedPoxFailFish-0KQ3leKsdxdER04n",
+   "t": "🔫 CS2 FR | HS for free  (by kilvextv)",
+   "d": "2026-09-26",
+   "dur": 60,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/SuspiciousEsteemedPoxFailFish-0KQ3leKsdxdER04n"
+  },
+  {
+   "s": "PiercingAcceptableAntelopeNononoCat-axNOuoUeGlbxnbvi",
+   "t": "🔫 CS2 FR | J'adore ces décales osées (by kilvextv)",
+   "d": "2026-09-25",
+   "dur": 33,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/PiercingAcceptableAntelopeNononoCat-axNOuoUeGlbxnbvi"
+  },
+  {
+   "s": "LaconicElegantSalsifyDendiFace-9jozF8oG5kOyg1qP",
+   "t": "🔫 CS2 FR | Le shoot le plus CHANCEUX depuis que je joue à CS (by kilvextv clipped by zoosta)",
+   "d": "2026-09-08",
+   "dur": 36,
+   "v": 18,
+   "url": "https://www.twitch.tv/kilvextv/clip/LaconicElegantSalsifyDendiFace-9jozF8oG5kOyg1qP"
+  },
+  {
+   "s": "DaintyClearSparrowKappaWealth-1Lbjkt-1qXxLP_2p",
+   "t": "🔫 CS2 FR | Blind? No pb (by kilvextv)",
+   "d": "2026-09-08",
+   "dur": 22,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/DaintyClearSparrowKappaWealth-1Lbjkt-1qXxLP_2p"
+  },
+  {
+   "s": "ConsiderateGiantReubenBlargNaut-__b1otg6uQjNG5uJ",
+   "t": "🔫 CS2 FR | Petit travers tracking (by kilvextv)",
+   "d": "2026-09-08",
+   "dur": 29,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/ConsiderateGiantReubenBlargNaut-__b1otg6uQjNG5uJ"
+  },
+  {
+   "s": "CrispySincereClipsdadPeteZaroll-FobtYuO1-lfg5Cwn",
+   "t": "🔫 CS2 FR | Longue vie au XM  (by kilvextv)",
+   "d": "2026-09-07",
+   "dur": 39,
+   "v": 7,
+   "url": "https://www.twitch.tv/kilvextv/clip/CrispySincereClipsdadPeteZaroll-FobtYuO1-lfg5Cwn"
+  },
+  {
+   "s": "ShinySourBottleTinyFace-3zNPmERauSUeAKei",
+   "t": "🔫 CS2 FR | Le petit ace du professeur (by ProfGamer)",
+   "d": "2026-09-07",
+   "dur": 37,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/ShinySourBottleTinyFace-3zNPmERauSUeAKei"
+  },
+  {
+   "s": "HomelyHorribleTardigradeBuddhaBar-rABvFSkWbbJN0Ex9",
+   "t": "🔫 CS2 FR | La scout ça me connait (by kilvextv)",
+   "d": "2026-09-07",
+   "dur": 58,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/HomelyHorribleTardigradeBuddhaBar-rABvFSkWbbJN0Ex9"
+  },
+  {
+   "s": "ArtsyBlitheDonkeyBuddhaBar-GWcjsjjjNlpURH3p",
+   "t": "🔫 CS2 FR | Ace AWP inferno  (by kilvextv)",
+   "d": "2026-09-06",
+   "dur": 60,
+   "v": 7,
+   "url": "https://www.twitch.tv/kilvextv/clip/ArtsyBlitheDonkeyBuddhaBar-GWcjsjjjNlpURH3p"
+  },
+  {
+   "s": "SneakyBovinePuppyOhMyDog-htMcz-UQhIHWqYyi",
+   "t": "🔫 CS2 FR | P'tit 3K qui fait plaisir à l'USP  (by kilvextv)",
+   "d": "2026-09-06",
+   "dur": 13,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/SneakyBovinePuppyOhMyDog-htMcz-UQhIHWqYyi"
+  },
+  {
+   "s": "SourAmusedOkapiSwiftRage-FPFMhj2HlPNMvNuL",
+   "t": "🔫 CS2 FR | P'tit 4K  (by kilvextv)",
+   "d": "2026-09-06",
+   "dur": 58,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/SourAmusedOkapiSwiftRage-FPFMhj2HlPNMvNuL"
+  },
+  {
+   "s": "JazzyBlatantAppleKeepo-eo7ot-RitgbpUSBj",
+   "t": "🔫 CS2 FR | Kill chanceux (by kilvextv)",
+   "d": "2026-09-06",
+   "dur": 16,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/JazzyBlatantAppleKeepo-eo7ot-RitgbpUSBj"
+  },
+  {
+   "s": "SpoopyLightTofuThisIsSparta-FvB_ROP4wkueEmxs",
+   "t": "🔫 CS2 FR | One tap qui fait plaiz  (by kilvextv)",
+   "d": "2026-09-06",
+   "dur": 14,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/SpoopyLightTofuThisIsSparta-FvB_ROP4wkueEmxs"
+  },
+  {
+   "s": "InventiveAntsyFriesResidentSleeper-SalctzwODAMitTPi",
+   "t": "jungle = alliés apparemment",
+   "d": "2026-08-13",
+   "dur": 11,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/InventiveAntsyFriesResidentSleeper-SalctzwODAMitTPi"
+  },
+  {
+   "s": "GorgeousChillyDelicataKAPOW-QdG3DNK9JYR9G6ew",
+   "t": "CLIP | 🔫 CS2 FR | Le timing de la smoke (by kilvextv)",
+   "d": "2026-08-13",
+   "dur": 32,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/GorgeousChillyDelicataKAPOW-QdG3DNK9JYR9G6ew"
+  },
+  {
+   "s": "FurryIntelligentEmuPastaThat-FlzAt7kDzZvo5mgh",
+   "t": "CLIP | 🔫 CS2 FR | Reflex avec une belle AK (by kilvextv)",
+   "d": "2026-08-13",
+   "dur": 27,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/FurryIntelligentEmuPastaThat-FlzAt7kDzZvo5mgh"
+  },
+  {
+   "s": "CarefulDiligentCatAsianGlow-a6qKLquygBfwtJnr",
+   "t": "CLIP | 🔫 CS2 FR | Almost (by kilvextv)",
+   "d": "2026-08-13",
+   "dur": 20,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/CarefulDiligentCatAsianGlow-a6qKLquygBfwtJnr"
+  },
+  {
+   "s": "DeliciousPopularStorkStinkyCheese-vLloVmSluj4lj7lz",
+   "t": "CLIP | 🔫 CS2 FR | Ptit 4K (by kilvextv)",
+   "d": "2026-08-13",
+   "dur": 60,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/DeliciousPopularStorkStinkyCheese-vLloVmSluj4lj7lz"
+  },
+  {
+   "s": "BloodyLitigiousFiddleheadsPipeHype-CUZWI5yr5sUXKOZC",
+   "t": "CLIP | 🔫 CS2 FR | Reflex (by kilvextv)",
+   "d": "2026-08-13",
+   "dur": 34,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/BloodyLitigiousFiddleheadsPipeHype-CUZWI5yr5sUXKOZC"
+  },
+  {
+   "s": "GoldenArtsyPeachWoofer-Qc_kzt9ibhYl3yQs",
+   "t": "CLIP | 🔫 CS2 FR | M'anphou est-il malade ? (by kilvextv)",
+   "d": "2026-08-13",
+   "dur": 20,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/GoldenArtsyPeachWoofer-Qc_kzt9ibhYl3yQs"
+  },
+  {
+   "s": "LightShakingHorseradishCmonBruh-3WDFijXnaGWRB-_-",
+   "t": "CLIP | 🔫 CS2 FR | Ptit 4K (by kilvextv)",
+   "d": "2026-08-13",
+   "dur": 53,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/LightShakingHorseradishCmonBruh-3WDFijXnaGWRB-_-"
+  },
+  {
+   "s": "ResourcefulGoldenCrabsSwiftRage-jieE-DLp0qm5eA1n",
+   "t": "Man on fire",
+   "d": "2026-08-13",
+   "dur": 30,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/ResourcefulGoldenCrabsSwiftRage-jieE-DLp0qm5eA1n"
+  },
+  {
+   "s": "SingleIncredulousPassionfruitDatBoi-vsNNBHRowz8dqlE5",
+   "t": "CLIP | 🔫 CS2 FR | La longue m'appartient (by kilvextv)",
+   "d": "2026-08-12",
+   "dur": 37,
+   "v": 9,
+   "url": "https://www.twitch.tv/kilvextv/clip/SingleIncredulousPassionfruitDatBoi-vsNNBHRowz8dqlE5"
+  },
+  {
+   "s": "HotLivelyPuppyCoolStoryBro-u6szgxYjVmYLIVOg",
+   "t": "CLIP | 🔫 CS2 FR | L'awp comme un prolongement de moi même (by Kilvex)",
+   "d": "2026-08-12",
+   "dur": 60,
+   "v": 7,
+   "url": "https://www.twitch.tv/kilvextv/clip/HotLivelyPuppyCoolStoryBro-u6szgxYjVmYLIVOg"
+  },
+  {
+   "s": "BigPowerfulFlyFeelsBadMan-fRrrPWJgh3YSJmVx",
+   "t": "silver non",
+   "d": "2026-08-12",
+   "dur": 58,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/BigPowerfulFlyFeelsBadMan-fRrrPWJgh3YSJmVx"
+  },
+  {
+   "s": "LightTransparentPigPupper-UgIOLggIFMUcmAgP",
+   "t": "CLIP | 🔫 CS2 FR | La rencontre un peu trop proche ^^ (by kilvextv)",
+   "d": "2026-08-12",
+   "dur": 47,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/LightTransparentPigPupper-UgIOLggIFMUcmAgP"
+  },
+  {
+   "s": "PiliableBoxyGarageWOOP-mDAI888Py2fjt7xN",
+   "t": "CLIP | 🔫 CS2 FR | La collat' (by Kilvex)",
+   "d": "2026-08-12",
+   "dur": 31,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/PiliableBoxyGarageWOOP-mDAI888Py2fjt7xN"
+  },
+  {
+   "s": "CaringBitterAntelopeCmonBruh-0YhNoyZiYGxRDUmU",
+   "t": "CLIP | 🔫 CS2 FR | ptit enchaînement (by kilvextv)",
+   "d": "2026-08-12",
+   "dur": 28,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/CaringBitterAntelopeCmonBruh-0YhNoyZiYGxRDUmU"
+  },
+  {
+   "s": "FaintNeighborlyNewtWow--h-T8D-oFqA6Tkh_",
+   "t": "CLIP | 🔫 CS2 FR | Joue-t-il avec du son ? (by kilvextv)",
+   "d": "2026-08-10",
+   "dur": 22,
+   "v": 7,
+   "url": "https://www.twitch.tv/kilvextv/clip/FaintNeighborlyNewtWow--h-T8D-oFqA6Tkh_"
+  },
+  {
+   "s": "EsteemedScaryPelicanPartyTime-UWIS2cHnuGfKimwh",
+   "t": "CLIP | 🔫 CS2 FR | L'habitude de la rampe T sur inferno (by kilvextv)",
+   "d": "2026-08-10",
+   "dur": 43,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/EsteemedScaryPelicanPartyTime-UWIS2cHnuGfKimwh"
+  },
+  {
+   "s": "HyperUglyEyeballEagleEye--7rMsGREXD3VCDXI",
+   "t": "CLIP | 🔫 CS2 FR | J'ai interrompu une réunion de terro ou ? (by kilvextv)",
+   "d": "2026-08-10",
+   "dur": 24,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/HyperUglyEyeballEagleEye--7rMsGREXD3VCDXI"
+  },
+  {
+   "s": "CrackyHonestCardTheRinger-ltWnM5a3ytJleDOa",
+   "t": "CLIP | 🔫 CS2 FR | Il a un casque antibruit sur les oreilles ? (by kilvextv)",
+   "d": "2026-08-10",
+   "dur": 39,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/CrackyHonestCardTheRinger-ltWnM5a3ytJleDOa"
+  },
+  {
+   "s": "HeartlessAgreeableOctopusJebaited-issJjbk1EBIhQQyZ",
+   "t": "CLIP | 🔫 CS2 FR | Tenir la longue à l'awp (by kilvextv)",
+   "d": "2026-08-10",
+   "dur": 40,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/HeartlessAgreeableOctopusJebaited-issJjbk1EBIhQQyZ"
+  },
+  {
+   "s": "SuspiciousUgliestHyenaOhMyDog-vzyrp4Cb8mcHwnYO",
+   "t": "CLIP | 🔫 CS2 FR | Premier cut au Talon qui fait plaiz (by kilvextv)",
+   "d": "2026-08-10",
+   "dur": 22,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/SuspiciousUgliestHyenaOhMyDog-vzyrp4Cb8mcHwnYO"
+  },
+  {
+   "s": "StupidFrozenVultureSeemsGood-OvqhvMmIsl-4gbqC",
+   "t": "CLIP | 🔫 CS2 FR | Noscope prefire comme d'hab (by kilvextv)",
+   "d": "2026-08-10",
+   "dur": 24,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/StupidFrozenVultureSeemsGood-OvqhvMmIsl-4gbqC"
+  },
+  {
+   "s": "InquisitiveProudPoxBabyRage-4j-Yy33lLlxZH62g",
+   "t": "CLIP | 🔫 CS2 FR | Le blast kill pépite (by kilvextv)",
+   "d": "2026-08-09",
+   "dur": 44,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/InquisitiveProudPoxBabyRage-4j-Yy33lLlxZH62g"
+  },
+  {
+   "s": "ArborealDrabZebraResidentSleeper-oc1HlzKQI0S-aTvP",
+   "t": "CLIP | 🔫 CS2 FR | XM et pokeball quel combo ! (by kilvextv)",
+   "d": "2026-08-05",
+   "dur": 54,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/ArborealDrabZebraResidentSleeper-oc1HlzKQI0S-aTvP"
+  },
+  {
+   "s": "TastyHardLadiesUWot-guuB6rWQE8CP1Ubi",
+   "t": "Le \"carnage\" <3",
+   "d": "2026-08-02",
+   "dur": 17,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/TastyHardLadiesUWot-guuB6rWQE8CP1Ubi"
+  },
+  {
+   "s": "CorrectLuckyFlamingoSpicyBoy-cNgi1s5O70wH3tE9",
+   "t": "CLIP | 🔫 CS2 FR | Toujours sympa les double travers (by kilvextv)",
+   "d": "2026-08-01",
+   "dur": 21,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/CorrectLuckyFlamingoSpicyBoy-cNgi1s5O70wH3tE9"
+  },
+  {
+   "s": "LaconicBoldDiamondTriHard-LGL1v8NTU_Z64064",
+   "t": "CLIP | 🔫 CS2 FR | Les prefire c'est banger (by kilvextv)",
+   "d": "2026-08-01",
+   "dur": 44,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/LaconicBoldDiamondTriHard-LGL1v8NTU_Z64064"
+  },
+  {
+   "s": "PunchyObservantPeafowlThunBeast-QYSTaQvih_P_l9zK",
+   "t": "CLIP | 🔫 CS2 FR | Le fameux blast (by kilvextv)",
+   "d": "2026-08-01",
+   "dur": 36,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/PunchyObservantPeafowlThunBeast-QYSTaQvih_P_l9zK"
+  },
+  {
+   "s": "StupidJazzyBadgerCopyThis-w4YK2HpQvD5IbRPv",
+   "t": "CLIP | 🔫 CS2 FR | Nettoyage de la water (by kilvextv)",
+   "d": "2026-07-31",
+   "dur": 50,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/StupidJazzyBadgerCopyThis-w4YK2HpQvD5IbRPv"
+  },
+  {
+   "s": "BadCrispyAsteriskDancingBanana-c2MDWynCxmOnGeQs",
+   "t": "CLIP | 🔫 CS2 FR | Fight désastreu mais c'est passé (by kilvextv)",
+   "d": "2026-07-31",
+   "dur": 53,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/BadCrispyAsteriskDancingBanana-c2MDWynCxmOnGeQs"
+  },
+  {
+   "s": "FamousBlueEggplantKappaPride--fFSNNh9p4kmApP-",
+   "t": "CLIP | 🔫 CS2 FR | Impossible de passer A avec moi (by kilvextv)",
+   "d": "2026-07-31",
+   "dur": 44,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/FamousBlueEggplantKappaPride--fFSNNh9p4kmApP-"
+  },
+  {
+   "s": "ExuberantAlluringTurnipMVGame-O56ZDInbdjHMqYPq",
+   "t": "CLIP | 🔫 CS2 FR | Les kills blast c'est sensationnel (by kilvextv)",
+   "d": "2026-07-31",
+   "dur": 58,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/ExuberantAlluringTurnipMVGame-O56ZDInbdjHMqYPq"
+  },
+  {
+   "s": "VainColorfulRabbitDendiFace-NeDDLxSvj97i3qbd",
+   "t": "CLIP | 🔫 CS2 FR | P'tit doublet pokeball (by kilvextv)",
+   "d": "2026-07-31",
+   "dur": 30,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/VainColorfulRabbitDendiFace-NeDDLxSvj97i3qbd"
+  },
+  {
+   "s": "HedonisticFurtiveNewtDBstyle-CArfyHyRYPQz9ais",
+   "t": "CLIP | 🔫 CS2 FR | La panique (by kilvextv)",
+   "d": "2026-07-29",
+   "dur": 55,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/HedonisticFurtiveNewtDBstyle-CArfyHyRYPQz9ais"
+  },
+  {
+   "s": "AmusedObesePheasantMrDestructoid-ZxMcVxHKzmRG-6UL",
+   "t": "CLIP | 🔫 CS2 FR | Toujours sympa les noscopes (by kilvextv)",
+   "d": "2026-07-29",
+   "dur": 16,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/AmusedObesePheasantMrDestructoid-ZxMcVxHKzmRG-6UL"
+  },
+  {
+   "s": "TameExcitedJackalWow-c_uTFPaDYLHz1Bta",
+   "t": "CLIP | 🔫 CS2 FR | PokéKill (by kilvextv)",
+   "d": "2026-07-28",
+   "dur": 9,
+   "v": 6,
+   "url": "https://www.twitch.tv/kilvextv/clip/TameExcitedJackalWow-c_uTFPaDYLHz1Bta"
+  },
+  {
+   "s": "PrettiestBoxyMoonNerfRedBlaster-w67GJs0CE6JAMbzR",
+   "t": "CLIP | 🔫 CS2 FR | Ace raté mais beaux kills (by kilvextv)",
+   "d": "2026-07-28",
+   "dur": 30,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/PrettiestBoxyMoonNerfRedBlaster-w67GJs0CE6JAMbzR"
+  },
+  {
+   "s": "NaiveTubularVanillaTF2John-cTIVLPfNKtqZcQTp",
+   "t": "CLIP | 🔫 CS2 FR | Kill smoke qui fait plaiz (by kilvextv)",
+   "d": "2026-07-28",
+   "dur": 22,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/NaiveTubularVanillaTF2John-cTIVLPfNKtqZcQTp"
+  },
+  {
+   "s": "PerfectDarkAsteriskPlanking-U0hIYx0fWQDXeYsp",
+   "t": "CLIP | 🔫 CS2 FR | Pokeball forever (by kilvextv)",
+   "d": "2026-07-28",
+   "dur": 20,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/PerfectDarkAsteriskPlanking-U0hIYx0fWQDXeYsp"
+  },
+  {
+   "s": "KitschyKathishArugulaDancingBaby-p-h59pat-Ok286yC",
+   "t": "CLIP | 🔫 CS2 FR | Ptit 4K (by kilvextv)",
+   "d": "2026-07-28",
+   "dur": 39,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/KitschyKathishArugulaDancingBaby-p-h59pat-Ok286yC"
+  },
+  {
+   "s": "DignifiedSmokyHumanStoneLightning-_6RCjCc8ynYWowbE",
+   "t": "CLIP | 🔫 CS2 FR | Petit 4K sympa (by kilvextv)",
+   "d": "2026-07-28",
+   "dur": 52,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/DignifiedSmokyHumanStoneLightning-_6RCjCc8ynYWowbE"
+  },
+  {
+   "s": "PlainTacitBarracudaVoHiYo-Qp2SaZK2yNaGFuR7",
+   "t": "CLIP | 🔫 CS2 FR | On améliore les utilities (by kilvextv)",
+   "d": "2026-07-28",
+   "dur": 38,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/PlainTacitBarracudaVoHiYo-Qp2SaZK2yNaGFuR7"
+  },
+  {
+   "s": "RoughGlamorousEggplantMau5-Gun9U0cKcxzJGH_y",
+   "t": "CLIP | 🔫 CS2 FR | P'tit travers sans y croire mais qui passe (by kilvextv)",
+   "d": "2026-07-27",
+   "dur": 30,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/RoughGlamorousEggplantMau5-Gun9U0cKcxzJGH_y"
+  },
+  {
+   "s": "TamePoorRatNotATK-vLMxikbvDboQ7HAC",
+   "t": "CLIP | 🔫 CS2 FR | Let's play hide & seek (by kilvextv)",
+   "d": "2026-07-27",
+   "dur": 47,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/TamePoorRatNotATK-vLMxikbvDboQ7HAC"
+  },
+  {
+   "s": "DirtyBumblingStarChefFrank-PcmVf0THsdpQX2Y-",
+   "t": "CLIP | 🔫 CS2 FR | Pokeball POWER (by kilvextv)",
+   "d": "2026-07-26",
+   "dur": 34,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/DirtyBumblingStarChefFrank-PcmVf0THsdpQX2Y-"
+  },
+  {
+   "s": "FrozenFrigidBulgogiNononoCat-UXHs9cJbc88oJ4MG",
+   "t": "CLIP | 🔫 CS2 FR | Price en roue libre et petit zeus au passage (by kilvextv)",
+   "d": "2026-07-25",
+   "dur": 46,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/FrozenFrigidBulgogiNononoCat-UXHs9cJbc88oJ4MG"
+  },
+  {
+   "s": "PleasantArtisticWalletLitFam-VNnnQXtxllCOZfef",
+   "t": "CLIP | 🔫 CS2 FR | Totally blind (by kilvextv)",
+   "d": "2026-07-25",
+   "dur": 20,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/PleasantArtisticWalletLitFam-VNnnQXtxllCOZfef"
+  },
+  {
+   "s": "RudeScaryFriseeOptimizePrime-OL6RtzyElBosXMUw",
+   "t": "CLIP | 🔫 CS2 FR | CS pourrait-il faire des serveurs qui prennent en compte les shoots (by kilvextv)",
+   "d": "2026-07-24",
+   "dur": 14,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/RudeScaryFriseeOptimizePrime-OL6RtzyElBosXMUw"
+  },
+  {
+   "s": "ConfidentGorgeousConsoleSpicyBoy-U2aFJHcwVGsbcfi5",
+   "t": "CLIP | 🔫 CS2 FR | clutch 1v4 (by miniwv2)",
+   "d": "2026-07-22",
+   "dur": 18,
+   "v": 18,
+   "url": "https://www.twitch.tv/kilvextv/clip/ConfidentGorgeousConsoleSpicyBoy-U2aFJHcwVGsbcfi5"
+  },
+  {
+   "s": "BlitheCoweringCaribouCmonBruh-i4y_a2lMfEY_Iryh",
+   "t": ":o",
+   "d": "2026-07-22",
+   "dur": 9,
+   "v": 13,
+   "url": "https://www.twitch.tv/kilvextv/clip/BlitheCoweringCaribouCmonBruh-i4y_a2lMfEY_Iryh"
+  },
+  {
+   "s": "ClumsyFastGerbilM4xHeh-yBpG6cO21RhBiLqF",
+   "t": "CLIP | 🔫 CS2 FR | Moonwalk (by kilvextv)",
+   "d": "2026-07-22",
+   "dur": 10,
+   "v": 9,
+   "url": "https://www.twitch.tv/kilvextv/clip/ClumsyFastGerbilM4xHeh-yBpG6cO21RhBiLqF"
+  },
+  {
+   "s": "TubularBumblingPancakeBrokeBack-IZKvmH35buiaYqxI",
+   "t": "CLIP | 🔫 CS2 FR | Jamais je me sépare de mon awp ! (by kilvextv)",
+   "d": "2026-07-22",
+   "dur": 41,
+   "v": 8,
+   "url": "https://www.twitch.tv/kilvextv/clip/TubularBumblingPancakeBrokeBack-IZKvmH35buiaYqxI"
+  },
+  {
+   "s": "TenderLivelyWasabiPicoMause-7Qh8gvmsNckcHflL",
+   "t": "CLIP | 🔫 CS2 FR | Petit kill molly qui fait plaiz (by kilvextv)",
+   "d": "2026-07-22",
+   "dur": 17,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/TenderLivelyWasabiPicoMause-7Qh8gvmsNckcHflL"
+  },
+  {
+   "s": "VastBoxyShallotWoofer-b4JQjG3n85D__wRw",
+   "t": "CLIP | 🔫 CS2 FR | Pokeball ! (by kilvextv)",
+   "d": "2026-07-22",
+   "dur": 7,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/VastBoxyShallotWoofer-b4JQjG3n85D__wRw"
+  },
+  {
+   "s": "ObservantVainSpaghettiHassaanChop-ShHKPnsKx5_zgAkb",
+   "t": "CLIP | 🔫 CS2 FR | Ce combat n'a AUCUN sens (by kilvextv)",
+   "d": "2026-07-20",
+   "dur": 14,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/ObservantVainSpaghettiHassaanChop-ShHKPnsKx5_zgAkb"
+  },
+  {
+   "s": "ProudFaithfulDelicataCharlietheUnicorn-V5YUBtxgCK-5l708",
+   "t": "CLIP | 🔫 CS2 FR | Kill smoke awp (by kilvextv)",
+   "d": "2026-07-19",
+   "dur": 17,
+   "v": 5,
+   "url": "https://www.twitch.tv/kilvextv/clip/ProudFaithfulDelicataCharlietheUnicorn-V5YUBtxgCK-5l708"
+  },
+  {
+   "s": "TolerantExcitedLampFrankerZ-SpT8xnyBalA7z1md",
+   "t": "CLIP | 🔫 CS2 FR | Reactivity (by kilvextv)",
+   "d": "2026-07-19",
+   "dur": 13,
+   "v": 2,
+   "url": "https://www.twitch.tv/kilvextv/clip/TolerantExcitedLampFrankerZ-SpT8xnyBalA7z1md"
+  },
+  {
+   "s": "CrepuscularTenuousCattleTheTarFu-P8JiAW5zD1JFMLAr",
+   "t": "CLIP | 🔫 CS2 FR | Coucou toi (by kilvextv)",
+   "d": "2026-07-18",
+   "dur": 14,
+   "v": 4,
+   "url": "https://www.twitch.tv/kilvextv/clip/CrepuscularTenuousCattleTheTarFu-P8JiAW5zD1JFMLAr"
+  },
+  {
+   "s": "PolishedArtsyWeaselCharlietheUnicorn-8y4x60W2k5Lqqhbv",
+   "t": "CLIP | 🔫 CS2 FR | Kill nade (by kilvextv)",
+   "d": "2026-07-17",
+   "dur": 60,
+   "v": 9,
+   "url": "https://www.twitch.tv/kilvextv/clip/PolishedArtsyWeaselCharlietheUnicorn-8y4x60W2k5Lqqhbv"
+  },
+  {
+   "s": "HandsomePoliteGnatAMPEnergy-0-8ilD5iV-iilwaR",
+   "t": "CLIP | 🔫 CS2 FR | Plaisir du noscope (by kilvextv)",
+   "d": "2026-07-17",
+   "dur": 17,
+   "v": 8,
+   "url": "https://www.twitch.tv/kilvextv/clip/HandsomePoliteGnatAMPEnergy-0-8ilD5iV-iilwaR"
+  },
+  {
+   "s": "TangentialSparklyConsoleDeIlluminati-Awt67k-pEaihuc8s",
+   "t": "CLIP | 🔫 CS2 FR | 4 kills Nuke (by kilvextv)",
+   "d": "2026-07-17",
+   "dur": 60,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/TangentialSparklyConsoleDeIlluminati-Awt67k-pEaihuc8s"
+  },
+  {
+   "s": "WanderingHedonisticBatHeyGirl-QjxMnQuvqH_8z2lS",
+   "t": "CLIP | 🔫 CS2 FR | Noscope single door nuke (by kilvextv)",
+   "d": "2026-07-17",
+   "dur": 14,
+   "v": 3,
+   "url": "https://www.twitch.tv/kilvextv/clip/WanderingHedonisticBatHeyGirl-QjxMnQuvqH_8z2lS"
+  },
+  {
+   "s": "UninterestedModernCardTakeNRG-tSlnX4lgFv_sObj8",
+   "t": "CLIP | 🔫 CS2 FR | Ace Cache (by kilvextv)",
+   "d": "2026-07-16",
+   "dur": 55,
+   "v": 28,
+   "url": "https://www.twitch.tv/kilvextv/clip/UninterestedModernCardTakeNRG-tSlnX4lgFv_sObj8"
+  }
  ]
 }
