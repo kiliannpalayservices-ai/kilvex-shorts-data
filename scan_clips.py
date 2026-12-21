@@ -57,6 +57,7 @@ def main():
                 "d": (c.get("created_at") or "")[:10],
                 "dur": round(c.get("duration") or 0),
                 "v": c.get("view_count") or 0,
+                "th": c.get("thumbnail_url") or "",
                 "url": c.get("url") or ("https://www.twitch.tv/%s/clip/%s" % (LOGIN, c["id"])),
             })
         cursor = (resp.get("pagination") or {}).get("cursor")
