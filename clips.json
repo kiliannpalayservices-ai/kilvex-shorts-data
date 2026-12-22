@@ -1,14 +1,23 @@
 {
- "generated": "2026-12-21T22:53:03Z",
+ "generated": "2026-12-22T05:58:26Z",
  "login": "kilvextv",
- "count": 170,
+ "count": 171,
  "clips": [
+  {
+   "s": "SparklingStrongLeopardPipeHype-HyGHBTJRhBVGYOHL",
+   "t": "WzBot CLIP | 🔫 CS2 FR | Mon poulet est... ce qu'il est :/ ! !lurk !socials !fun !disc (by kilvextv)",
+   "d": "2026-12-22",
+   "dur": 60,
+   "v": 2,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c8a54cc0-bf97-4a68-ad5e-366d98073833/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/SparklingStrongLeopardPipeHype-HyGHBTJRhBVGYOHL"
+  },
   {
    "s": "BrightSlipperyMonitorWoofer-ngcSdajyL-I0xGYZ",
    "t": "🔫 CS2 FR | Le talent à l'état pur (et oui, il a finit par faire son ace) (by anthoSTRONG)",
    "d": "2026-12-21",
    "dur": 23,
-   "v": 18,
+   "v": 19,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/957f6a03-cf20-4d54-9633-9de5cafef79f/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/BrightSlipperyMonitorWoofer-ngcSdajyL-I0xGYZ"
   },
@@ -76,15 +85,6 @@
    "url": "https://www.twitch.tv/kilvextv/clip/EntertainingBlazingGalagoTebowing-VCdgbj7O70a1DjxJ"
   },
   {
-   "s": "DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP",
-   "t": "🔫 CS2 FR | Tout est dans l'arme en effet, l'AWP comme d'hab (by kilvextv)",
-   "d": "2026-12-19",
-   "dur": 36,
-   "v": 2,
-   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62155ce7-5be9-4f8f-8f90-39cc36712dc3/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "url": "https://www.twitch.tv/kilvextv/clip/DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP"
-  },
-  {
    "s": "ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl",
    "t": "🔫 CS2 FR | Celui là si c'est pas de la luck :p (by kilvextv)",
    "d": "2026-12-19",
@@ -92,6 +92,15 @@
    "v": 2,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62f48877-0c10-4902-92a3-b8894883a8d8/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl"
+  },
+  {
+   "s": "DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP",
+   "t": "🔫 CS2 FR | Tout est dans l'arme en effet, l'AWP comme d'hab (by kilvextv)",
+   "d": "2026-12-19",
+   "dur": 36,
+   "v": 2,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62155ce7-5be9-4f8f-8f90-39cc36712dc3/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP"
   },
   {
    "s": "ExuberantZealousWolverineBIRB-gZMqT3uc6g4BpiXs",
