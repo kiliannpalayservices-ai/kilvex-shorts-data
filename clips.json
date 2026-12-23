@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:40:37Z",
+ "generated": "2026-12-23T17:05:31Z",
  "login": "kilvextv",
  "count": 173,
  "clips": [
@@ -8,7 +8,7 @@
    "t": "WzBot CLIP | 🔫 CS2 FR | Well, ça part en première ou quoi l'équipe ?! !lurk !socia (by kilvextv)",
    "d": "2026-12-23",
    "dur": 60,
-   "v": 2,
+   "v": 4,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/957367b1-58fb-4fb8-806a-c1db3856a392/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/CharmingSpeedyMochaSuperVinlin-hZiKJbdt_e2UNH0K"
   },
@@ -35,7 +35,7 @@
    "t": "🔫 CS2 FR | Le talent à l'état pur (et oui, il a finit par faire son ace) (by anthoSTRONG)",
    "d": "2026-12-21",
    "dur": 23,
-   "v": 19,
+   "v": 20,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/957f6a03-cf20-4d54-9633-9de5cafef79f/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/BrightSlipperyMonitorWoofer-ngcSdajyL-I0xGYZ"
   },
@@ -134,8 +134,8 @@
    "t": "🔫 CS2 FR | Du cheat sur CS ? Noooonnn... La preuve en image... (by kilvextv)",
    "d": "2026-12-16",
    "dur": 19,
-   "v": 16,
-   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d5a9c0c9-f638-422c-80a0-f62ec0899257/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "v": 17,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2940aa13-ad9c-4452-b8b0-c361a49cf5dd/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/TolerantSolidGarageCoolCat-Xr0z2q0MQzY6GZG6"
   },
   {
@@ -373,6 +373,15 @@
    "url": "https://www.twitch.tv/kilvextv/clip/TentativeAbstruseMoonFUNgineer-goIK4bkoPm3wBSPr"
   },
   {
+   "s": "CleanTriumphantSquirrelFloof-DMU06fSSSr2VvmAC",
+   "t": "🔫 CS2 FR | Massacre au Mag-7 ? (by kilvextv)",
+   "d": "2026-10-29",
+   "dur": 32,
+   "v": 4,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/089fb48f-b7b8-403f-baa6-82e3292065ea/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/CleanTriumphantSquirrelFloof-DMU06fSSSr2VvmAC"
+  },
+  {
    "s": "GoodColorfulOkapiFrankerZ-b74RD0ucTSXHOh8o",
    "t": "🔫 CS2 FR | Les randoms tjrs là pour nous régaler (by kilvextv)",
    "d": "2026-10-29",
@@ -380,15 +389,6 @@
    "v": 4,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/27aa8dcd-ad89-481d-bd4a-923af8cd056a/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/GoodColorfulOkapiFrankerZ-b74RD0ucTSXHOh8o"
-  },
-  {
-   "s": "CleanTriumphantSquirrelFloof-DMU06fSSSr2VvmAC",
-   "t": "🔫 CS2 FR | Massacre au Mag-7 ? (by kilvextv)",
-   "d": "2026-10-29",
-   "dur": 32,
-   "v": 3,
-   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/089fb48f-b7b8-403f-baa6-82e3292065ea/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "url": "https://www.twitch.tv/kilvextv/clip/CleanTriumphantSquirrelFloof-DMU06fSSSr2VvmAC"
   },
   {
    "s": "DeafEmpathicCrabKappa-7qcE4Z5HU7KYQS_v",
