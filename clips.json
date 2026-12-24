@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:29:21Z",
+ "generated": "2026-12-24T19:51:07Z",
  "login": "kilvextv",
  "count": 177,
  "clips": [
@@ -139,15 +139,6 @@
    "url": "https://www.twitch.tv/kilvextv/clip/EntertainingBlazingGalagoTebowing-VCdgbj7O70a1DjxJ"
   },
   {
-   "s": "ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl",
-   "t": "🔫 CS2 FR | Celui là si c'est pas de la luck :p (by kilvextv)",
-   "d": "2026-12-19",
-   "dur": 28,
-   "v": 2,
-   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62f48877-0c10-4902-92a3-b8894883a8d8/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "url": "https://www.twitch.tv/kilvextv/clip/ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl"
-  },
-  {
    "s": "DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP",
    "t": "🔫 CS2 FR | Tout est dans l'arme en effet, l'AWP comme d'hab (by kilvextv)",
    "d": "2026-12-19",
@@ -155,6 +146,15 @@
    "v": 2,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62155ce7-5be9-4f8f-8f90-39cc36712dc3/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP"
+  },
+  {
+   "s": "ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl",
+   "t": "🔫 CS2 FR | Celui là si c'est pas de la luck :p (by kilvextv)",
+   "d": "2026-12-19",
+   "dur": 28,
+   "v": 2,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62f48877-0c10-4902-92a3-b8894883a8d8/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl"
   },
   {
    "s": "ExuberantZealousWolverineBIRB-gZMqT3uc6g4BpiXs",
@@ -935,7 +935,7 @@
    "t": "🔫 CS2 FR | Le shoot le plus CHANCEUX depuis que je joue à CS (by kilvextv clipped by zoosta)",
    "d": "2026-09-08",
    "dur": 36,
-   "v": 19,
+   "v": 22,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/353670e4-522b-4db2-9936-fb314b2dec15/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/LaconicElegantSalsifyDendiFace-9jozF8oG5kOyg1qP"
   },
@@ -1115,7 +1115,7 @@
    "t": "CLIP | 🔫 CS2 FR | La longue m'appartient (by kilvextv)",
    "d": "2026-08-12",
    "dur": 37,
-   "v": 10,
+   "v": 11,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/140b4736-672e-47fe-ae63-2042e21fbd97/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/SingleIncredulousPassionfruitDatBoi-vsNNBHRowz8dqlE5"
   },
