@@ -1,14 +1,23 @@
 {
- "generated": "2026-12-29T23:15:07Z",
+ "generated": "2026-12-30T05:33:30Z",
  "login": "kilvextv",
- "count": 177,
+ "count": 178,
  "clips": [
+  {
+   "s": "OriginalScarySharkNononoCat-Pp0IC4IyVFDtN36N",
+   "t": "WzBot CLIP | 🔫 CS2 FR | Aller le retour de vacs de Noël ^^ !lurk !socials !fun !disc (by kilvextv)",
+   "d": "2026-12-29",
+   "dur": 60,
+   "v": 1,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e9acf920-f181-4a37-9504-71aa94a94690/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/OriginalScarySharkNononoCat-Pp0IC4IyVFDtN36N"
+  },
   {
    "s": "ComfortableSassyDillMVGame-UvCr3Ksx7yWGXEiy",
    "t": "WzBot CLIP | 🔫 CS2 FR | Well, ça part en première ou quoi l'équipe ?! !lurk !socia (by kilvextv)",
    "d": "2026-12-24",
    "dur": 60,
-   "v": 3,
+   "v": 6,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/df63bd69-09f1-44c5-8b81-96b4e4202863/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/ComfortableSassyDillMVGame-UvCr3Ksx7yWGXEiy"
   },
@@ -35,9 +44,18 @@
    "t": "WzBot CLIP | 🔫 CS2 FR | Well, ça part en première ou quoi l'équipe ?! !lurk !socia (by kilvextv)",
    "d": "2026-12-23",
    "dur": 60,
-   "v": 4,
+   "v": 5,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/957367b1-58fb-4fb8-806a-c1db3856a392/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/CharmingSpeedyMochaSuperVinlin-hZiKJbdt_e2UNH0K"
+  },
+  {
+   "s": "RespectfulOddOwlAllenHuhu-w9K96u5XqLk9MHlC",
+   "t": "WzBot CLIP | 🔫 CS2 FR | Well, ça part en première ou quoi l'équipe ?! !lurk !socia (by zoostaa)",
+   "d": "2026-12-23",
+   "dur": 60,
+   "v": 2,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/da77cefa-150b-4cfa-aa6c-3efe01c186d7/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/RespectfulOddOwlAllenHuhu-w9K96u5XqLk9MHlC"
   },
   {
    "s": "HonestFrozenCucumberDxCat-CmzlKAE9S-3jdSIR",
@@ -47,15 +65,6 @@
    "v": 1,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ebffccc5-8bae-4571-8b25-018fc5b81fd4/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/HonestFrozenCucumberDxCat-CmzlKAE9S-3jdSIR"
-  },
-  {
-   "s": "RespectfulOddOwlAllenHuhu-w9K96u5XqLk9MHlC",
-   "t": "WzBot CLIP | 🔫 CS2 FR | Well, ça part en première ou quoi l'équipe ?! !lurk !socia (by zoostaa)",
-   "d": "2026-12-23",
-   "dur": 60,
-   "v": 1,
-   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/da77cefa-150b-4cfa-aa6c-3efe01c186d7/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "url": "https://www.twitch.tv/kilvextv/clip/RespectfulOddOwlAllenHuhu-w9K96u5XqLk9MHlC"
   },
   {
    "s": "SparklingStrongLeopardPipeHype-HyGHBTJRhBVGYOHL",
@@ -760,15 +769,6 @@
    "url": "https://www.twitch.tv/kilvextv/clip/AmusedCourageousGarbageSaltBae-PPde-Iv94wuvH7CX"
   },
   {
-   "s": "AliveFunCurlewVoteNay-FwYd6_ZIxB6CWZS5",
-   "t": "🔫 CS2 FR | Un petit ace fort sympathique (by kilvextv)",
-   "d": "2026-10-05",
-   "dur": 58,
-   "v": 3,
-   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/08a2070a-7819-4fe2-8edd-6b188b6a759a/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "url": "https://www.twitch.tv/kilvextv/clip/AliveFunCurlewVoteNay-FwYd6_ZIxB6CWZS5"
-  },
-  {
    "s": "ImpartialTenderKangarooAMPEnergyCherry-EOdZ_WlT4HIbm1Se",
    "t": "🔫 CS2 FR | Et ça enchaîne les kills (by kilvextv)",
    "d": "2026-10-04",
@@ -812,6 +812,15 @@
    "v": 2,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/03796e77-1fd5-4d98-8356-e6a3ff016a60/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/AmusedTentativeEchidnaCoolStoryBob-jiJLXA9xXZCc4PaS"
+  },
+  {
+   "s": "VenomousGeniusPeppermintDxCat-F71Ej_eonyxyD-W0",
+   "t": "🔫 CS2 FR | P'tit one tap CT qui fait plaiz (by kilvextv)",
+   "d": "2026-09-30",
+   "dur": 32,
+   "v": 3,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d52d6d0c-ea88-46bf-bff4-9f4ebd266946/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/VenomousGeniusPeppermintDxCat-F71Ej_eonyxyD-W0"
   },
   {
    "s": "VenomousGeniusPeppermintDxCat-F71Ej_eonyxyD-W0",
