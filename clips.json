@@ -1,8 +1,17 @@
 {
- "generated": "2026-12-31T02:18:31Z",
+ "generated": "2026-12-31T11:59:24Z",
  "login": "kilvextv",
- "count": 181,
+ "count": 182,
  "clips": [
+  {
+   "s": "GenerousAnnoyingShieldWow-JhNxuR3xhakeO8qt",
+   "t": "Pardon ??",
+   "d": "2026-12-31",
+   "dur": 18,
+   "v": 8,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ecbede8e-675a-4511-af83-9f314666f6f3/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/GenerousAnnoyingShieldWow-JhNxuR3xhakeO8qt"
+  },
   {
    "s": "SpicyRichKuduBrokeBack-a_bZNYvj4KmHwNtv",
    "t": "WzBot CLIP | 🔫 CS2 FR | Aller le retour de vacs de Noël ^^ !lurk !socials !fun !disc (by kilvextv)",
@@ -175,15 +184,6 @@
    "url": "https://www.twitch.tv/kilvextv/clip/EntertainingBlazingGalagoTebowing-VCdgbj7O70a1DjxJ"
   },
   {
-   "s": "ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl",
-   "t": "🔫 CS2 FR | Celui là si c'est pas de la luck :p (by kilvextv)",
-   "d": "2026-12-19",
-   "dur": 28,
-   "v": 2,
-   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62f48877-0c10-4902-92a3-b8894883a8d8/landscape/thumb/thumb-0000000000-480x272.jpg",
-   "url": "https://www.twitch.tv/kilvextv/clip/ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl"
-  },
-  {
    "s": "DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP",
    "t": "🔫 CS2 FR | Tout est dans l'arme en effet, l'AWP comme d'hab (by kilvextv)",
    "d": "2026-12-19",
@@ -191,6 +191,15 @@
    "v": 2,
    "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62155ce7-5be9-4f8f-8f90-39cc36712dc3/landscape/thumb/thumb-0000000000-480x272.jpg",
    "url": "https://www.twitch.tv/kilvextv/clip/DelightfulDreamyCrowWOOP-qRF0m_RQBMb_yMdP"
+  },
+  {
+   "s": "ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl",
+   "t": "🔫 CS2 FR | Celui là si c'est pas de la luck :p (by kilvextv)",
+   "d": "2026-12-19",
+   "dur": 28,
+   "v": 2,
+   "th": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62f48877-0c10-4902-92a3-b8894883a8d8/landscape/thumb/thumb-0000000000-480x272.jpg",
+   "url": "https://www.twitch.tv/kilvextv/clip/ShortArborealLlamaRitzMitz-4qMx3iRXccOWukOl"
   },
   {
    "s": "ExuberantZealousWolverineBIRB-gZMqT3uc6g4BpiXs",
